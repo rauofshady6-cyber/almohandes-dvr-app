@@ -1,0 +1,37 @@
+{
+    "name": "المهندس | حاسبة وقت الكاميرات",
+    "short_name": "المهندس",
+    "start_url": ".",
+    "display": "standalone",
+    "background_color": "#030A1C",
+    "theme_color": "#030A1C",
+    "lang": "ar",
+    "dir": "rtl",
+    "description": "حاسبة وقت تسجيل كاميرات المراقبة DVR بدقة وبدون إنترنت",
+    "orientation": "portrait-primary",
+    "prefer_related_applications": false,
+    "icons": [
+        {
+            "src": "icons/Icon-192.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-maskable-192.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "maskable"
+        },
+        {
+            "src": "icons/Icon-maskable-512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "maskable"
+        }
+    ]
+}
